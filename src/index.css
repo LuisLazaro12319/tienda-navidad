@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background-color: #f9f8f6;
+    color: #111827;
+    overflow-x: hidden;
+  }
+
+  .font-editorial {
+    font-family: 'DM Serif Display', Georgia, serif;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes bulbTwinkleA {
+  0%, 100% {
+    opacity: 0.95;
+    filter: drop-shadow(0 0 6px currentColor);
+  }
+  50% {
+    opacity: 0.45;
+    filter: drop-shadow(0 0 2px currentColor);
+  }
+}
+
+@keyframes bulbTwinkleB {
+  0%, 100% {
+    opacity: 0.5;
+    filter: drop-shadow(0 0 2px currentColor);
+  }
+  50% {
+    opacity: 1;
+    filter: drop-shadow(0 0 7px currentColor);
+  }
+}
+
+@keyframes giftShake {
+  0%, 100% {
+    transform: rotate(0deg) scale(1);
+  }
+  20% {
+    transform: rotate(-6deg) scale(1.04);
+  }
+  40% {
+    transform: rotate(6deg) scale(1.04);
+  }
+  60% {
+    transform: rotate(-4deg) scale(1.02);
+  }
+  80% {
+    transform: rotate(4deg) scale(1.02);
+  }
+}
+
+.bulb-a {
+  animation: bulbTwinkleA 2.6s ease-in-out infinite;
+}
+
+.bulb-b {
+  animation: bulbTwinkleB 2.6s ease-in-out infinite;
+}
+
+.gift-wiggle {
+  animation: giftShake 2.8s ease-in-out infinite;
+}

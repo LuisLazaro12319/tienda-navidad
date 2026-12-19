@@ -93,12 +93,12 @@ export const BagDrawer: React.FC<BagDrawerProps> = ({
         onClick={(e) => e.stopPropagation()}
       >
         {/* Header bolsa */}
-        <div className="flex items-center justify-between bg-[#0D2B22] px-5 py-4 text-white">
+        <div className="flex items-center justify-between bg-gradient-to-r from-[#15803D] to-[#16A34A] px-5 py-4 text-white">
           <div className="flex items-center gap-2.5">
-            <ShoppingBag className="h-5 w-5 text-[#D4A853]" />
+            <ShoppingBag className="h-5 w-5 text-[#FEF08A]" />
             <div>
               <h3 className="text-base font-extrabold tracking-tight">Mi Bolsa Navideña</h3>
-              <p className="text-[11px] text-[#C2D8D0]">Cambios extendidos hasta el 15/01</p>
+              <p className="text-[11px] text-[#DCFCE7]">Cambios extendidos hasta el 15/01</p>
             </div>
           </div>
           <button
@@ -114,7 +114,7 @@ export const BagDrawer: React.FC<BagDrawerProps> = ({
         {/* Barra de envío gratis */}
         {items.length > 0 && !orderDone && (
           <div className="border-b border-gray-100 bg-[#F8FAF9] px-5 py-3">
-            <div className="flex items-center justify-between text-xs font-semibold text-[#0D2B22]">
+            <div className="flex items-center justify-between text-xs font-semibold text-[#15803D]">
               <span className="flex items-center gap-1.5">
                 <Truck className="h-4 w-4 text-[#C81E32]" />
                 {missingForFreeShip === 0 ? (
@@ -131,7 +131,7 @@ export const BagDrawer: React.FC<BagDrawerProps> = ({
             </div>
             <div className="mt-1.5 h-2 w-full overflow-hidden rounded-full bg-gray-200">
               <div
-                className="h-full rounded-full bg-gradient-to-r from-[#0D2B22] to-[#10B981] transition-all duration-300"
+                className="h-full rounded-full bg-gradient-to-r from-[#15803D] to-[#22C55E] transition-all duration-300"
                 style={{ width: `${shipPct}%` }}
               />
             </div>
@@ -145,7 +145,7 @@ export const BagDrawer: React.FC<BagDrawerProps> = ({
               <div className="flex h-16 w-16 items-center justify-center rounded-full bg-emerald-100 text-emerald-700">
                 <CheckCircle2 className="h-9 w-9" />
               </div>
-              <h4 className="mt-4 font-editorial text-3xl text-[#0D2B22]">
+              <h4 className="mt-4 font-editorial text-3xl text-[#15803D]">
                 ¡Pedido Confirmado!
               </h4>
               <p className="mt-2 max-w-xs text-xs leading-relaxed text-gray-600">
@@ -155,14 +155,14 @@ export const BagDrawer: React.FC<BagDrawerProps> = ({
               <div className="mt-5 w-full rounded-2xl border border-gray-200 bg-[#F9F8F6] p-4 text-left text-xs">
                 <p className="font-bold text-[#111827]">Resumen de orden #NAV-2026</p>
                 <p className="mt-1 text-gray-600">Modalidad: {deliveryMode}</p>
-                <p className="mt-1 font-extrabold text-[#0D2B22]">
+                <p className="mt-1 font-extrabold text-[#15803D]">
                   Total abonado: {formatARS(finalTotal)}
                 </p>
               </div>
               <button
                 type="button"
                 onClick={resetAndClose}
-                className="mt-6 inline-flex min-h-[44px] w-full items-center justify-center whitespace-nowrap rounded-xl bg-[#0D2B22] px-5 py-3 text-sm font-bold text-white transition hover:bg-[#143F32]"
+                className="mt-6 inline-flex min-h-[44px] w-full items-center justify-center whitespace-nowrap rounded-xl bg-[#15803D] px-5 py-3 text-sm font-bold text-white transition hover:bg-[#16A34A]"
               >
                 Seguir explorando la tienda
               </button>
@@ -179,7 +179,7 @@ export const BagDrawer: React.FC<BagDrawerProps> = ({
               <button
                 type="button"
                 onClick={onClose}
-                className="mt-6 inline-flex min-h-[42px] items-center justify-center whitespace-nowrap rounded-xl bg-[#0D2B22] px-6 py-2.5 text-xs font-bold text-white"
+                className="mt-6 inline-flex min-h-[42px] items-center justify-center whitespace-nowrap rounded-xl bg-[#15803D] px-6 py-2.5 text-xs font-bold text-white hover:bg-[#16A34A]"
               >
                 Ver Colección Navidad
               </button>
@@ -268,12 +268,12 @@ export const BagDrawer: React.FC<BagDrawerProps> = ({
                         value={couponInput}
                         onChange={(e) => setCouponInput(e.target.value)}
                         placeholder="Código (probá NAVIDAD15)"
-                        className="w-full rounded-xl border border-gray-200 bg-white py-2 pr-3 pl-8 text-xs font-semibold outline-none focus:border-[#0D2B22]"
+                        className="w-full rounded-xl border border-gray-200 bg-white py-2 pr-3 pl-8 text-xs font-semibold outline-none focus:border-[#15803D]"
                       />
                     </div>
                     <button
                       type="submit"
-                      className="whitespace-nowrap rounded-xl bg-[#0D2B22] px-3.5 py-2 text-xs font-bold text-white transition hover:bg-[#154234]"
+                      className="whitespace-nowrap rounded-xl bg-[#15803D] px-3.5 py-2 text-xs font-bold text-white transition hover:bg-[#16A34A]"
                     >
                       Aplicar
                     </button>
@@ -297,7 +297,7 @@ export const BagDrawer: React.FC<BagDrawerProps> = ({
                     value={buyerName}
                     onChange={(e) => setBuyerName(e.target.value)}
                     placeholder="Ej: Sofía Martínez"
-                    className="w-full rounded-xl border border-gray-200 bg-white px-3.5 py-2.5 text-xs outline-none focus:border-[#0D2B22]"
+                    className="w-full rounded-xl border border-gray-200 bg-white px-3.5 py-2.5 text-xs outline-none focus:border-[#15803D]"
                   />
                 </div>
                 <div>
@@ -307,7 +307,7 @@ export const BagDrawer: React.FC<BagDrawerProps> = ({
                   <select
                     value={deliveryMode}
                     onChange={(e) => setDeliveryMode(e.target.value)}
-                    className="w-full rounded-xl border border-gray-200 bg-white px-3.5 py-2.5 text-xs outline-none focus:border-[#0D2B22]"
+                    className="w-full rounded-xl border border-gray-200 bg-white px-3.5 py-2.5 text-xs outline-none focus:border-[#15803D]"
                   >
                     <option>Envío Express a domicilio (24-48 hs)</option>
                     <option>Retiro sin cargo en Showroom</option>

@@ -24,7 +24,7 @@ export const MysteryGiftModal: React.FC<MysteryGiftModalProps> = ({
       aria-label="Regalo sorpresa de Navidad"
       className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 p-4 backdrop-blur-xs"
     >
-      <div className="relative w-full max-w-sm overflow-hidden rounded-3xl border border-[#D4A853]/40 bg-[#0D2B22] p-6 text-center text-white shadow-2xl">
+      <div className="relative w-full max-w-sm overflow-hidden rounded-3xl border border-[#FDE047]/45 bg-gradient-to-b from-[#168A42] to-[#126330] p-6 text-center text-white shadow-2xl">
         <button
           type="button"
           onClick={onClose}
@@ -44,7 +44,7 @@ export const MysteryGiftModal: React.FC<MysteryGiftModalProps> = ({
             <h3 className="mt-3 font-editorial text-3xl text-white">
               Tenés un regalo esperando
             </h3>
-            <p className="mt-2 text-xs leading-relaxed text-[#C9DDD6]">
+            <p className="mt-2 text-xs leading-relaxed text-[#ECFDF5]">
               Tocá el paquete navideño para descubrir tu beneficio exclusivo en toda la colección de fiestas.
             </p>
 
@@ -68,19 +68,19 @@ export const MysteryGiftModal: React.FC<MysteryGiftModalProps> = ({
           </>
         ) : (
           <>
-            <div className="mx-auto mt-5 flex h-16 w-16 items-center justify-center rounded-full bg-[#10B981]/20 text-[#34D399]">
+            <div className="mx-auto mt-5 flex h-16 w-16 items-center justify-center rounded-full bg-white/20 text-[#FEF08A]">
               <Check className="h-9 w-9" />
             </div>
-            <h3 className="mt-3 font-editorial text-3xl text-[#FCE7B2]">
+            <h3 className="mt-3 font-editorial text-3xl text-[#FEF08A]">
               ¡Ganaste 15% OFF!
             </h3>
-            <p className="mt-1.5 text-xs text-[#D5E6E0]">
+            <p className="mt-1.5 text-xs text-[#ECFDF5]">
               Tu cupón navideño ya quedó activado automáticamente en tu bolsa de compras:
             </p>
 
-            <div className="my-5 rounded-2xl border border-dashed border-[#D4A853] bg-white/10 py-3">
-              <span className="text-xs text-[#D5E6E0]">CÓDIGO ACTIVO</span>
-              <p className="mt-0.5 text-xl font-extrabold tracking-widest text-[#FCE7B2]">
+            <div className="my-5 rounded-2xl border border-dashed border-[#FEF08A] bg-black/15 py-3">
+              <span className="text-xs text-[#DCFCE7]">CÓDIGO ACTIVO</span>
+              <p className="mt-0.5 text-xl font-extrabold tracking-widest text-[#FEF08A]">
                 {HOLIDAY_COUPON_CODE}
               </p>
             </div>
@@ -88,7 +88,7 @@ export const MysteryGiftModal: React.FC<MysteryGiftModalProps> = ({
             <button
               type="button"
               onClick={onClose}
-              className="inline-flex min-h-[44px] w-full items-center justify-center whitespace-nowrap rounded-xl bg-white px-5 py-3 text-sm font-extrabold text-[#0D2B22] transition hover:bg-[#F3F4F6]"
+              className="inline-flex min-h-[44px] w-full items-center justify-center whitespace-nowrap rounded-xl bg-white px-5 py-3 text-sm font-extrabold text-[#15803D] transition hover:bg-[#F3F4F6]"
             >
               Usar mi 15% OFF en el Catálogo
             </button>

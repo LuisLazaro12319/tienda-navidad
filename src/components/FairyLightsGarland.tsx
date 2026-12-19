@@ -24,9 +24,9 @@ export const FairyLightsGarland: React.FC<{ enabled: boolean }> = ({ enabled }) 
       >
         <path
           d={`M 0 4 ${wireSegments}`}
-          stroke="#1E3A2F"
+          stroke="#15803D"
           strokeWidth="1.4"
-          strokeOpacity="0.4"
+          strokeOpacity="0.45"
         />
         {BULB_XS.map((cx, idx) => {
           const color = BULB_COLORS[idx % BULB_COLORS.length];

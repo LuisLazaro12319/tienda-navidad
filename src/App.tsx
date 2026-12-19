@@ -144,8 +144,8 @@ export default function App() {
   };
 
   const badgeClasses = (tone?: 'red' | 'green' | 'gold') => {
-    if (tone === 'green') return 'bg-[#0D2B22] text-white';
-    if (tone === 'gold') return 'bg-[#1F2937] text-[#FCE7B2]';
+    if (tone === 'green') return 'bg-[#16A34A] text-white';
+    if (tone === 'gold') return 'bg-[#1F2937] text-[#FEF08A]';
     return 'bg-[#C81E32] text-white';
   };
 
@@ -154,10 +154,10 @@ export default function App() {
       <MagicSnowCanvas enabled={magicOn} />
 
       {/* Barra superior promo navideña */}
-      <div className="relative z-40 bg-[#0D2B22] px-3.5 py-2 text-[11px] text-white sm:text-xs">
+      <div className="relative z-40 bg-gradient-to-r from-[#15803D] via-[#16A34A] to-[#15803D] px-3.5 py-2 text-[11px] text-white sm:text-xs">
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-2">
           <div className="flex min-w-0 items-center gap-1.5 font-semibold">
-            <Sparkles className="h-3.5 w-3.5 shrink-0 text-[#F5C451]" />
+            <Sparkles className="h-3.5 w-3.5 shrink-0 text-[#FEF08A]" />
             {couponUnlocked ? (
               <span className="truncate">
                 ¡Cupón {HOLIDAY_COUPON_CODE} (15% OFF) activo!
@@ -188,11 +188,11 @@ export default function App() {
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-3.5 py-3 sm:px-6">
           {/* LOGO + "TIENDA" al lado */}
           <a href="#top" className="flex shrink-0 items-center gap-2.5">
-            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#0D2B22] shadow-xs">
+            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-[#16A34A] to-[#15803D] shadow-xs">
               <svg viewBox="0 0 32 32" className="h-6 w-6" fill="none" aria-hidden="true">
                 <path
                   d="M16 4l3.5 7h-2.3l4 6.5h-2.7L23 25H9l4.5-7.5h-2.7l4-6.5h-2.3L16 4z"
-                  fill="#F5C451"
+                  fill="#FEF08A"
                 />
                 <rect x="14.5" y="25" width="3" height="3.5" rx="0.8" fill="#C81E32" />
               </svg>
@@ -215,7 +215,7 @@ export default function App() {
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder="Buscar sweater, vestido, gift box..."
-              className="w-full rounded-full border border-gray-200 bg-[#F9F8F6] py-2 pr-8 pl-10 text-xs font-medium text-[#111827] outline-none transition focus:border-[#0D2B22] focus:bg-white"
+              className="w-full rounded-full border border-gray-200 bg-[#F9F8F6] py-2 pr-8 pl-10 text-xs font-medium text-[#111827] outline-none transition focus:border-[#15803D] focus:bg-white"
             />
             {searchQuery && (
               <button
@@ -259,9 +259,9 @@ export default function App() {
             <button
               type="button"
               onClick={() => setBagOpen(true)}
-              className="inline-flex h-9 items-center gap-1.5 whitespace-nowrap rounded-full bg-[#0D2B22] px-3 text-xs font-bold text-white shadow-xs transition hover:bg-[#154234] sm:h-10 sm:gap-2 sm:px-4"
+              className="inline-flex h-9 items-center gap-1.5 whitespace-nowrap rounded-full bg-[#15803D] px-3 text-xs font-bold text-white shadow-xs transition hover:bg-[#16A34A] sm:h-10 sm:gap-2 sm:px-4"
             >
-              <ShoppingBag className="h-4 w-4 text-[#F5C451]" />
+              <ShoppingBag className="h-4 w-4 text-[#FEF08A]" />
               <span className="hidden sm:inline">Bolsa</span>
               <span className="flex h-5 min-w-5 items-center justify-center rounded-full bg-[#C81E32] px-1.5 text-[11px] font-extrabold text-white">
                 {totalBagCount}
@@ -276,7 +276,7 @@ export default function App() {
 
       {/* HERO CAMPAÑA NAVIDAD (Optimizado primero para móvil y espectacular en PC) */}
       <section className="px-3.5 pt-4 pb-6 sm:px-6 sm:pt-7 sm:pb-10">
-        <div className="mx-auto max-w-6xl overflow-hidden rounded-3xl bg-[#0D2B22] text-white shadow-[0_24px_60px_-22px_rgba(13,43,34,0.55)]">
+        <div className="mx-auto max-w-6xl overflow-hidden rounded-3xl bg-gradient-to-br from-[#168A42] via-[#15803D] to-[#116330] text-white shadow-[0_24px_60px_-20px_rgba(21,128,61,0.45)]">
           <div className="grid items-center lg:grid-cols-12">
             {/* Imagen primero en móvil para impacto visual inmediato tipo App de moda */}
             <div className="relative order-1 lg:order-2 lg:col-span-6">
@@ -285,25 +285,25 @@ export default function App() {
                 alt="Colección Especial Navidad TIENDA"
                 className="aspect-[16/11] w-full object-cover sm:aspect-[16/10] lg:aspect-[5/4] lg:h-full"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#0D2B22] via-transparent to-transparent lg:hidden" />
-              <div className="absolute top-3 left-3 inline-flex items-center gap-1.5 rounded-full bg-black/55 px-3 py-1 text-[11px] font-bold text-[#FCE7B2] backdrop-blur-md">
-                <Sparkles className="h-3.5 w-3.5 text-[#F5C451]" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#15803D] via-transparent to-transparent lg:hidden" />
+              <div className="absolute top-3 left-3 inline-flex items-center gap-1.5 rounded-full bg-black/55 px-3 py-1 text-[11px] font-bold text-[#FEF08A] backdrop-blur-md">
+                <Sparkles className="h-3.5 w-3.5 text-[#FACC15]" />
                 Colección cápsula Fiestas 2026
               </div>
             </div>
 
             {/* Copy y CTAs */}
             <div className="order-2 p-5 sm:p-8 lg:order-1 lg:col-span-6 lg:p-11">
-              <span className="hidden items-center gap-1.5 rounded-full border border-[#D4A853]/40 bg-white/10 px-3 py-1 text-xs font-bold text-[#FCE7B2] lg:inline-flex">
-                <Sparkles className="h-3.5 w-3.5 text-[#F5C451]" />
+              <span className="hidden items-center gap-1.5 rounded-full border border-[#FEF08A]/40 bg-white/15 px-3 py-1 text-xs font-bold text-[#FEF08A] lg:inline-flex">
+                <Sparkles className="h-3.5 w-3.5 text-[#FEF08A]" />
                 Edición Especial Nochebuena &amp; Regalos
               </span>
 
               <h1 className="font-editorial text-3xl leading-[1.08] text-white sm:text-5xl lg:mt-4">
-                Vestí la magia de <span className="italic text-[#F5C451]">estas fiestas.</span>
+                Vestí la magia de <span className="italic text-[#FEF08A]">estas fiestas.</span>
               </h1>
 
-              <p className="mt-2.5 max-w-md text-xs leading-relaxed text-[#D1E3DC] sm:mt-4 sm:text-sm">
+              <p className="mt-2.5 max-w-md text-xs leading-relaxed text-[#ECFDF5] sm:mt-4 sm:text-sm">
                 Prendas de edición limitada, sets listos para regalar bajo el árbol y envío express
                 garantizado antes del 24 de diciembre.
               </p>
@@ -319,31 +319,31 @@ export default function App() {
                 <button
                   type="button"
                   onClick={() => setGiftModalOpen(true)}
-                  className="inline-flex min-h-[44px] items-center justify-center gap-1.5 whitespace-nowrap rounded-xl bg-white px-4 py-3 text-xs font-extrabold text-[#0D2B22] transition hover:bg-gray-100 active:scale-[0.99] sm:px-5 sm:text-sm"
+                  className="inline-flex min-h-[44px] items-center justify-center gap-1.5 whitespace-nowrap rounded-xl bg-white px-4 py-3 text-xs font-extrabold text-[#15803D] shadow-sm transition hover:bg-gray-100 active:scale-[0.99] sm:px-5 sm:text-sm"
                 >
                   <Gift className="h-4 w-4 text-[#C81E32]" />
                   {couponUnlocked ? 'Ver mi 15% OFF' : 'Abrir Regalo 15%'}
                 </button>
               </div>
 
-              <div className="mt-6 grid grid-cols-3 gap-2 border-t border-white/15 pt-4 text-center sm:text-left">
+              <div className="mt-6 grid grid-cols-3 gap-2 border-t border-white/20 pt-4 text-center sm:text-left">
                 <div>
-                  <p className="whitespace-nowrap text-sm font-extrabold text-[#FCE7B2] sm:text-base">
+                  <p className="whitespace-nowrap text-sm font-extrabold text-[#FEF08A] sm:text-base">
                     3 y 6 Cuotas
                   </p>
-                  <p className="text-[11px] text-[#BDD3CB]">Sin interés</p>
+                  <p className="text-[11px] text-[#DCFCE7]">Sin interés</p>
                 </div>
                 <div>
-                  <p className="whitespace-nowrap text-sm font-extrabold text-[#FCE7B2] sm:text-base">
+                  <p className="whitespace-nowrap text-sm font-extrabold text-[#FEF08A] sm:text-base">
                     Envío 24 hs
                   </p>
-                  <p className="text-[11px] text-[#BDD3CB]">Llega p/ Navidad</p>
+                  <p className="text-[11px] text-[#DCFCE7]">Llega p/ Navidad</p>
                 </div>
                 <div>
-                  <p className="whitespace-nowrap text-sm font-extrabold text-[#FCE7B2] sm:text-base">
+                  <p className="whitespace-nowrap text-sm font-extrabold text-[#FEF08A] sm:text-base">
                     Caja Regalo
                   </p>
-                  <p className="text-[11px] text-[#BDD3CB]">Sin cargo extra</p>
+                  <p className="text-[11px] text-[#DCFCE7]">Sin cargo extra</p>
                 </div>
               </div>
             </div>
@@ -362,7 +362,7 @@ export default function App() {
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder="Buscar prendas..."
-              className="h-10 w-full rounded-xl border border-gray-200 bg-white pr-8 pl-9 text-xs font-medium text-[#111827] outline-none focus:border-[#0D2B22]"
+              className="h-10 w-full rounded-xl border border-gray-200 bg-white pr-8 pl-9 text-xs font-medium text-[#111827] outline-none focus:border-[#15803D]"
             />
             {searchQuery && (
               <button
@@ -379,7 +379,7 @@ export default function App() {
             value={sortBy}
             onChange={(e) => setSortBy(e.target.value as 'destacados' | 'menor' | 'mayor')}
             aria-label="Ordenar productos"
-            className="h-10 shrink-0 rounded-xl border border-gray-200 bg-white px-2.5 py-0 text-xs leading-10 font-bold text-[#111827] outline-none focus:border-[#0D2B22]"
+            className="h-10 shrink-0 rounded-xl border border-gray-200 bg-white px-2.5 py-0 text-xs leading-10 font-bold text-[#111827] outline-none focus:border-[#15803D]"
           >
             <option value="destacados">Destacados</option>
             <option value="menor">Menor precio</option>
@@ -403,7 +403,7 @@ export default function App() {
             <select
               value={sortBy}
               onChange={(e) => setSortBy(e.target.value as 'destacados' | 'menor' | 'mayor')}
-              className="rounded-xl border border-gray-200 bg-white px-3 py-2 text-xs font-bold text-[#111827] outline-none focus:border-[#0D2B22]"
+              className="rounded-xl border border-gray-200 bg-white px-3 py-2 text-xs font-bold text-[#111827] outline-none focus:border-[#15803D]"
             >
               <option value="destacados">Destacados Navidad</option>
               <option value="menor">Precio: menor a mayor</option>
@@ -426,8 +426,8 @@ export default function App() {
                 }}
                 className={`min-h-[36px] shrink-0 whitespace-nowrap rounded-full px-4 py-1.5 text-xs font-bold transition ${
                   active
-                    ? 'bg-[#0D2B22] text-white shadow-xs'
-                    : 'border border-gray-200 bg-white text-[#1F2937] hover:border-gray-400'
+                    ? 'bg-[#15803D] text-white shadow-xs'
+                    : 'border border-gray-200 bg-white text-[#1F2937] hover:border-[#15803D]'
                 }`}
               >
                 {cat.label}
@@ -461,7 +461,7 @@ export default function App() {
                 setOnlyFavorites(false);
                 setActiveCat('todo');
               }}
-              className="mt-4 inline-flex min-h-[40px] items-center justify-center whitespace-nowrap rounded-xl bg-[#0D2B22] px-5 py-2 text-xs font-bold text-white"
+              className="mt-4 inline-flex min-h-[40px] items-center justify-center whitespace-nowrap rounded-xl bg-[#15803D] px-5 py-2 text-xs font-bold text-white hover:bg-[#16A34A]"
             >
               Ver todo el catálogo
             </button>
@@ -574,8 +574,8 @@ export default function App() {
                               }
                               className={`h-6 min-w-[26px] rounded-md border px-1.5 text-[10px] font-bold transition sm:h-7 sm:min-w-[32px] sm:text-xs ${
                                 active
-                                  ? 'border-[#0D2B22] bg-[#0D2B22] text-white'
-                                  : 'border-gray-200 bg-[#F9F8F6] text-gray-700 hover:border-gray-400'
+                                  ? 'border-[#15803D] bg-[#15803D] text-white'
+                                  : 'border-gray-200 bg-[#F9F8F6] text-gray-700 hover:border-[#15803D]'
                               }`}
                             >
                               {s}
@@ -618,7 +618,7 @@ export default function App() {
       <section className="border-y border-gray-200 bg-white py-10">
         <div className="mx-auto grid max-w-6xl grid-cols-1 gap-4 px-3.5 sm:grid-cols-3 sm:px-6">
           <div className="flex items-start gap-3.5 rounded-2xl bg-[#F9F8F6] p-4">
-            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#0D2B22] text-[#F5C451]">
+            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#15803D] text-[#FEF08A]">
               <Truck className="h-5 w-5" />
             </div>
             <div>
@@ -642,7 +642,7 @@ export default function App() {
           </div>
 
           <div className="flex items-start gap-3.5 rounded-2xl bg-[#F9F8F6] p-4">
-            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#0D2B22] text-[#F5C451]">
+            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#15803D] text-[#FEF08A]">
               <RefreshCw className="h-5 w-5" />
             </div>
             <div>
@@ -656,7 +656,7 @@ export default function App() {
       </section>
 
       {/* FOOTER (con pb-24 en móvil para dejar libre la barra de navegación inferior estilo App) */}
-      <footer className="bg-[#0D2B22] pt-10 pb-24 text-white md:pb-12">
+      <footer className="bg-gradient-to-r from-[#146C34] via-[#15803D] to-[#146C34] pt-10 pb-24 text-white md:pb-12">
         <div className="mx-auto flex max-w-6xl flex-col justify-between gap-6 px-4 sm:flex-row sm:items-center sm:px-6">
           <div>
             <div className="flex items-center gap-2">
@@ -665,14 +665,14 @@ export default function App() {
                 Edición Navidad
               </span>
             </div>
-            <p className="mt-1.5 text-xs text-[#B7CEC6]">
+            <p className="mt-1.5 text-xs text-[#DCFCE7]">
               Catálogo interactivo mobile-first • Moda, Streetwear &amp; Regalos de Fin de Año.
             </p>
           </div>
 
-          <div className="flex flex-wrap items-center gap-4 text-xs text-[#B7CEC6]">
+          <div className="flex flex-wrap items-center gap-4 text-xs text-[#DCFCE7]">
             <span className="inline-flex items-center gap-1.5">
-              <ShieldCheck className="h-4 w-4 text-[#F5C451]" />
+              <ShieldCheck className="h-4 w-4 text-[#FEF08A]" />
               Compra Protegida
             </span>
             <span>• © {new Date().getFullYear()} TIENDA</span>
@@ -692,7 +692,7 @@ export default function App() {
               setOnlyFavorites(false);
               setActiveCat('todo');
             }}
-            className="flex flex-col items-center justify-center rounded-xl py-1 text-[11px] font-bold text-[#0D2B22]"
+            className="flex flex-col items-center justify-center rounded-xl py-1 text-[11px] font-bold text-[#15803D]"
           >
             <Home className="h-5 w-5" />
             <span className="mt-0.5">Inicio</span>
@@ -701,7 +701,7 @@ export default function App() {
           <button
             type="button"
             onClick={scrollToCatalog}
-            className="flex flex-col items-center justify-center rounded-xl py-1 text-[11px] font-bold text-gray-600 hover:text-[#0D2B22]"
+            className="flex flex-col items-center justify-center rounded-xl py-1 text-[11px] font-bold text-gray-600 hover:text-[#15803D]"
           >
             <LayoutGrid className="h-5 w-5" />
             <span className="mt-0.5">Catálogo</span>
@@ -722,7 +722,7 @@ export default function App() {
             className="relative flex flex-col items-center justify-center rounded-xl py-1 text-[11px] font-bold text-gray-700"
           >
             <div className="relative">
-              <ShoppingBag className="h-5 w-5 text-[#0D2B22]" />
+              <ShoppingBag className="h-5 w-5 text-[#15803D]" />
               {totalBagCount > 0 && (
                 <span className="absolute -top-1.5 -right-2.5 flex h-4 min-w-4 items-center justify-center rounded-full bg-[#C81E32] px-1 text-[10px] font-extrabold text-white">
                   {totalBagCount}

@@ -81,7 +81,7 @@ export const ProductModal: React.FC<ProductModalProps> = ({
             <div>
               <div className="flex items-start justify-between gap-2">
                 <div>
-                  <span className="inline-flex items-center gap-1 text-xs font-bold text-[#0D2B22]">
+                  <span className="inline-flex items-center gap-1 text-xs font-bold text-[#15803D]">
                     <Star className="h-3.5 w-3.5 fill-[#D4A853] text-[#D4A853]" />
                     {product.rating} • {product.material}
                   </span>
@@ -129,7 +129,7 @@ export const ProductModal: React.FC<ProductModalProps> = ({
                         onClick={() => setColorName(c.name)}
                         className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-semibold transition ${
                           active
-                            ? 'border-[#0D2B22] bg-[#0D2B22] text-white'
+                            ? 'border-[#15803D] bg-[#15803D] text-white'
                             : 'border-gray-200 bg-white text-gray-800 hover:border-gray-400'
                         }`}
                       >
@@ -159,7 +159,7 @@ export const ProductModal: React.FC<ProductModalProps> = ({
                         onClick={() => setSize(s)}
                         className={`min-h-[36px] min-w-[44px] rounded-xl border px-3 text-xs font-bold transition ${
                           active
-                            ? 'border-[#0D2B22] bg-[#0D2B22] text-white'
+                            ? 'border-[#15803D] bg-[#15803D] text-white'
                             : 'border-gray-200 bg-white text-[#111827] hover:border-gray-400'
                         }`}
                       >
@@ -176,7 +176,7 @@ export const ProductModal: React.FC<ProductModalProps> = ({
                   type="checkbox"
                   checked={giftWrap}
                   onChange={(e) => setGiftWrap(e.target.checked)}
-                  className="h-4 w-4 accent-[#0D2B22]"
+                  className="h-4 w-4 accent-[#15803D]"
                 />
                 <Gift className="h-4 w-4 shrink-0 text-[#C81E32]" />
                 <span className="font-semibold text-[#111827]">
